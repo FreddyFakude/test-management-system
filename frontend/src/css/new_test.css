@@ -1,0 +1,260 @@
+.tc-wrapper {
+  width: 100%;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.tc-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.tc-header h2 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.tc-add-btn {
+  padding: 10px 20px;
+  background: linear-gradient(to right, #003a8c, #7dd7f7);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s ease;
+}
+
+.tc-add-btn:hover {
+  opacity: 0.9;
+}
+
+.tc-controls {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.tc-controls input,
+.tc-controls select {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.tc-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+}
+
+.tc-table th,
+.tc-table td {
+  padding: 12px 10px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.tc-table th {
+  background: #f8f8f8;
+  font-weight: 600;
+}
+
+.tc-empty {
+  text-align: center;
+  padding: 20px;
+  color: #999;
+}
+
+.tc-actions button {
+  margin-right: 5px;
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.tc-edit-btn {
+  background: #0267a3;
+  color: white;
+}
+
+.tc-edit-btn:hover {
+  background: #014a75;
+}
+
+.tc-delete-btn {
+  background: #c0392b;
+  color: white;
+}
+
+.tc-delete-btn:hover {
+  background: #8b1e1a;
+}
+
+/* Modal */
+.req-modal-wrapper {
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+}
+
+.req-modal {
+  width: 70%;
+  max-width: 900px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.req-create-header {
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.req-close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: black;
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.req-form-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.req-input,
+.req-dropdown,
+.req-textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+  font-size: 16px;
+  background: #fafafa;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.req-textarea {
+  height: 70px;
+  resize: none;
+}
+
+.req-type-btn {
+  padding: 10px 20px;
+  background: #0267a3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s ease;
+}
+
+.req-type-btn.active,
+.req-type-btn:hover {
+  background: #014a75;
+}
+
+.req-submit-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.req-submit-btn {
+  padding: 12px 28px;
+  background: linear-gradient(to right, #003a8c, #7dd7f7);
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.req-submit-btn:hover {
+  opacity: 0.9;
+}
+
+.tc-step-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.tc-step-item input {
+  flex: 1;
+}
+
+.tc-delete-step-btn {
+  background: #c0392b;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  font-size: 18px;
+  cursor: pointer;
+  line-height: 0;
+}
+
+.tc-delete-step-btn:hover {
+  background: #8b1e1a;
+}
+
+.Toastify__progress-bar {
+  background: linear-gradient(to right, #003a8c, #7dd7f7);
+}
+
+/* Add Step button placement */
+.tc-add-step-wrapper {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 10px;
+  margin-bottom: 25px;
+}
+
+/* Add Step button style */
+.tc-add-step-btn {
+  padding: 10px 18px;
+  background: #0267a3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.tc-add-step-btn:hover {
+  background: #014a75;
+}

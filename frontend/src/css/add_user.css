@@ -1,0 +1,116 @@
+.user-page-container {
+    width: 90%;
+    margin: 30px auto;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+
+.back-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #0077b6;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    margin-left: -10px;
+    color: white;
+}
+
+.top-bar-add {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    margin-bottom: 25px;
+}
+
+.left-group {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-wrapper {
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    padding: 12px 18px;
+    border-radius: 10px;
+    width: 380px;
+    border: 1px solid #ccc;
+}
+
+.search-icon {
+    font-size: 20px;
+    color: #444;
+}
+
+.search-input {
+    border: none;
+    outline: none;
+    width: 100%;
+    margin-left: 12px;
+    font-size: 18px;
+    color: #333;
+}
+
+.add-user-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(45deg, #001f80, #5fa8ff);
+    padding: 12px 22px;
+    font-size: 18px;
+    border-radius: 10px;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.add-user-btn:hover {
+    background: #03045E;
+}
+
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.user-table th {
+    text-align: left;
+    padding: 16px;
+    border-bottom: 2px solid #e4e4e4;
+    font-size: 18px;
+    color: black;
+}
+
+.user-table td {
+    padding: 16px;
+    font-size: 17px;
+    border-bottom: 1px solid #f2f2f2;
+    color: #333;
+}
+
+.user-table tbody tr:hover {
+    background: rgba(0, 112, 255, 0.08);
+    cursor: pointer;
+}
+
+.edit-btn {
+    background: #ff6161;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.edit-btn:hover {
+    background: #e44e4e;
+}

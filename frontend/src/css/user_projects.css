@@ -1,0 +1,195 @@
+.app-container {
+    display: flex;
+    height: 100vh;
+    background: #f4f6fa;
+    font-size: 18px;
+}
+
+.sidebar {
+    width: 300px;
+    background: #ffffff !important;
+    height: 100vh;
+    padding-top: 20px;
+    position: fixed;
+    left: 0;
+    top: 0;
+    overflow-y: auto;
+    transition: width 0.3s ease;
+}
+
+.sidebar.collapsed {
+    width: 80px;
+}
+
+.sidebar.collapsed .menu-item {
+    justify-content: center;
+    padding: 14px 0;
+}
+
+.sidebar.collapsed .menu-item svg {
+    font-size: 26px;
+}
+
+.sidebar.collapsed .menu-item span {
+    display: none;
+}
+
+.sidebar-header {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 10px 15px;
+    position: relative;
+}
+
+.burger-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+.menu-icon {
+    font-size: 28px;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+
+.project-section {
+    margin-top: 20px;
+}
+
+.project-dropdown {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 20px;
+    padding: 14px 12px;
+    cursor: pointer;
+    border: 2px solid #d0d0d0;
+    border-radius: 8px;
+    background: #fafafa;
+}
+
+.boxed-dropdown {
+    border: 2px solid #d0d0d0;
+    border-radius: 8px;
+    margin-top: 6px;
+    padding: 10px;
+    background: white;
+    width: 100%;
+}
+
+.dropdown-item {
+    padding: 10px 8px;
+    border-radius: 6px;
+    font-size: 18px;
+}
+
+.dropdown-item:hover {
+    background: #efefef;
+}
+
+
+.sidebar-items {
+    margin-top: 20px;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 22px;
+    cursor: pointer;
+    font-size: 19px;
+}
+
+.menu-item:hover {
+    background: #efefef;
+}
+
+.menu-item svg {
+    font-size: 23px;
+}
+
+.main-content {
+    padding: 30px;
+    transition: margin-left 0.3s ease, width 0.3s ease;
+}
+
+.main-content.shifted {
+    margin-left: 300px;
+    width: calc(100% - 300px);
+}
+
+.main-content.expanded {
+    margin-left: 80px;
+    width: calc(100% - 80px);
+}
+
+
+.search-bar input {
+    width: 500px;
+    padding: 15px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+}
+
+.table-wrapper {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 30px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.table-header h2 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.new-test-btn {
+    background: linear-gradient(45deg, #001f80, #5fa8ff);
+    padding: 12px 22px;
+    font-size: 18px;
+    border-radius: 10px;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td {
+    padding: 18px 12px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+    font-size: 18px;
+}
+
+.wide-col {
+    width: 40%;
+}
+
+.table tbody tr:hover {
+    background: rgba(0, 120, 255, 0.08);
+    cursor: pointer;
+}
+
+.checked-row {
+    background: rgba(0, 120, 255, 0.18) !important;
+}
